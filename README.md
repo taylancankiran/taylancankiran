@@ -14,9 +14,11 @@ My main interests are computer networking, cybersecurity, and operating systems.
 
 ## Projects
 
-- **Vehicle Management System** — C#, Entity Framework
-- **Zoo Management System** — C#, Raw SQL (Group Project)
--  **[Graph Route Planner](https://github.com/taylancankiran/graph-route-planner)** — Java, Dijkstra, BFS, DFS
+## Projects
+
+- **[Graph Route Planner](https://github.com/taylancankiran/graph-route-planner)** — Java, Dijkstra, BFS, DFS
+- **[Vehicle Management System](https://github.com/taylancankiran/vehicle-management-system)** — C#, ASP.NET Core MVC, Entity Framework Core (Group Project)
+- **[Zoo Management System](https://github.com/taylancankiran/zoo-management-system)** — C#, ASP.NET Core MVC, ADO.NET, SQL Server (Group Project)
 
 ## Currently Learning
 
