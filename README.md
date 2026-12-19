@@ -12,7 +12,7 @@ My main interests are computer networking, cybersecurity, and operating systems.
 - **Networking:** TCP/IP, DNS, HTTP
 - **Tools:** Wireshark, Cisco Packet Tracer, Nmap, SQLmap
 
-## Projects
+
 
 ## Projects
 
