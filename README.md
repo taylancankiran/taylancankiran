@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**taylancankiran/taylancankiran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Taylan Can Kıran 👋
 
-Here are some ideas to get you started:
+I'm a third-year Computer Engineering student at Adana Alparslan Türkeş Science and Technology University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main interests are computer networking, cybersecurity, and operating systems.
+
+## Technical Skills
+
+- **Programming:** Java, Python, C, C#
+- **Database:** SQL, Entity Framework
+- **Networking:** TCP/IP, DNS, HTTP
+- **Tools:** Wireshark, Cisco Packet Tracer, Nmap, SQLmap
+
+## Projects
+
+- **Vehicle Management System** — C#, Entity Framework
+- **Zoo Management System** — C#, Raw SQL (Group Project)
+- **Dijkstra's Shortest Path Algorithm** — Java
+
+## Currently Learning
+
+- Computer Networks and Network Protocols
+- Operating Systems
+- Cybersecurity Fundamentals
+- Siber Vatan Training Program
+
+## Education
+
+**Adana Alparslan Türkeş Science and Technology University**
+
+B.Sc. in Computer Engineering | 2023–2028 (Expected)
